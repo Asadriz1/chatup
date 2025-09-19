@@ -1,0 +1,12 @@
+{
+  "name": "chatup",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["chat", "video-calls", "messaging", "language-exchange", "react", "express"],
+  "author": "asadrizvi",
+  "license": "MIT",
+  "description": "ChatUp - A modern fullstack chat and video calling application with language exchange features"
+}
