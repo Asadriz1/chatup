@@ -3,10 +3,18 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
   },
   "keywords": ["chat", "video-calls", "messaging", "language-exchange", "react", "express"],
   "author": "asadrizvi",
   "license": "MIT",
-  "description": "ChatUp - A modern fullstack chat and video calling application with language exchange features"
+  "description": "ChatUp - A modern fullstack chat and video calling application with language exchange features",
+  "engines": {
+    "node": ">=14.x"
+  }
 }
